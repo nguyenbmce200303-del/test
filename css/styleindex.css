@@ -13,12 +13,14 @@ body {
 /* Use a 12-column grid system to format web page content [1 point].
 Sử dụng hệ lưới 12 cột để định dạng nội dung trang web [1 điểm]. */
 
+/* Khung lưới 12 cột: chia 12 cột đều nhau (1fr) và tạo khoảng cách 20px giữa các ô */
 .grid-12 {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   gap: 20px;
 }
 
+/* Quy định số cột mà từng class chiếm trên lưới 12 cột (từ 1 đến 12 cột) */
 .col-1, .col-2, .col-3, .col-4, .col-5, .col-6,
 .col-7, .col-8, .col-9, .col-10, .col-11, .col-12 {
   float: none;
@@ -38,6 +40,7 @@ Sử dụng hệ lưới 12 cột để định dạng nội dung trang web [1 �
 .col-11 { grid-column: span 11; }
 .col-12 { grid-column: span 12; }
 
+/* Responsive cho màn hình điện thoại (chiều rộng từ 767px trở xuống) */
 @media (max-width: 767px) {
   .col-1, .col-2, .col-3, .col-4, .col-5, .col-6,
   .col-7, .col-8, .col-9, .col-10, .col-11, .col-12 {
@@ -436,6 +439,29 @@ Sử dụng CSS để định dạng giỏ đặt phòng và biểu mẫu đăng
   border-radius: 4px;
 }
 
+/* Đưa nhãn (label) của Tour Registration nằm phía trên ô nhập liệu */
+.tour-registration .form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.tour-registration .form-group > label,
+.tour-registration .form-group > [class*="col-"] {
+  float: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  text-align: left !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.tour-registration .form-group > label {
+  margin-bottom: 6px;
+}
+
 /* Use css to format the customer reviews section [1 point].
 Sử dụng CSS để định dạng khu vực đánh giá của khách hàng [1 điểm]. */
 
@@ -559,95 +585,75 @@ Sử dụng CSS để định dạng footer và bố cục responsive cho màn h
     padding: 16px;
   }
 
+  .review-card {
+    padding: 18px 14px;
+  }
+}
 
-
-  /* Ép màu thanh điều hướng, link và badge đúng theo mẫu đề */
-nav.navbar.staynest-navbar {
+/* Ép ưu tiên cao để ghi đè style mặc định của Bootstrap 3.3.7 */
+html body nav.navbar.staynest-navbar,
+html body .staynest-navbar {
   background-color: #22252a !important;
-  border: none !important;
+  background-image: none !important;
+  border-color: #22252a !important;
   border-radius: 0 !important;
 }
 
-nav.navbar.staynest-navbar .navbar-brand {
-  color: #f8f9fa !important;
+html body .staynest-navbar .navbar-brand {
+  color: #ffffff !important;
   text-decoration: none !important;
 }
 
-nav.navbar.staynest-navbar .staynest-nav > li > a {
+html body .staynest-navbar .staynest-nav > li > a {
   color: #d0d5dd !important;
+  background-color: transparent !important;
   text-decoration: none !important;
 }
 
-nav.navbar.staynest-navbar .staynest-nav > li > a:hover,
-nav.navbar.staynest-navbar .staynest-nav > li > a:focus {
+html body .staynest-navbar .staynest-nav > li > a:hover,
+html body .staynest-navbar .staynest-nav > li > a:focus {
   color: #ffffff !important;
   background-color: transparent !important;
 }
 
-nav.navbar.staynest-navbar .badge-booking {
+html body .staynest-navbar .badge-booking {
   background-color: #28a745 !important;
   color: #ffffff !important;
 }
 
-/* Ép màu các nút bấm khớp với mẫu đề */
-.banner-btn.btn,
-.homestay-btn.btn,
-.tour-btn.btn {
+html body .btn.banner-btn,
+html body .btn.homestay-btn,
+html body .btn.tour-btn {
   background-color: #28a745 !important;
+  background-image: none !important;
   border-color: #28a745 !important;
   color: #ffffff !important;
   text-decoration: none !important;
 }
 
-.banner-btn.btn:hover,
-.homestay-btn.btn:hover,
-.tour-btn.btn:hover {
+html body .btn.banner-btn:hover,
+html body .btn.homestay-btn:hover,
+html body .btn.tour-btn:hover {
   background-color: #218838 !important;
   border-color: #1e7e34 !important;
   color: #ffffff !important;
 }
 
-#checkout-btn.btn {
+html body #checkout-btn.btn {
   background-color: #337ab7 !important;
+  background-image: none !important;
   border-color: #2e6da4 !important;
   color: #ffffff !important;
 }
 
-#clear-cart-btn.btn {
+html body #clear-cart-btn.btn {
   background-color: #d9534f !important;
+  background-image: none !important;
   border-color: #d43f3a !important;
   color: #ffffff !important;
 }
 
-/* Đưa nhãn (label) của Tour Registration nằm phía trên ô nhập liệu */
-.tour-registration .form-group {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-}
-
-.tour-registration .form-group > label,
-.tour-registration .form-group > [class*="col-"] {
-  float: none !important;
-  width: 100% !important;
-  max-width: 100% !important;
-  text-align: left !important;
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-}
-
-.tour-registration .form-group > label {
-  margin-bottom: 6px;
-}
-
-/* Đồng bộ màu nền footer với navbar */
-.footer {
+html body .footer {
   background-color: #22252a !important;
-}
-
-  .review-card {
-    padding: 18px 14px;
-  }
+  color: #f8f9fa !important;
 }
