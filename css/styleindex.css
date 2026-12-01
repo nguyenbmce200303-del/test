@@ -667,7 +667,14 @@ html body .footer {
 
 
 
-/* Thanh điều hướng màu đen và căn lề chuẩn giống mẫu đề */
+/* Ẩn ảnh/icon lỗi nếu có nằm ngay trước chữ StayNest */
+html body .staynest-navbar .navbar-brand img,
+html body .staynest-navbar .navbar-header > img,
+html body .staynest-navbar .navbar-header > a:not(.navbar-brand) img {
+  display: none !important;
+}
+
+/* Thanh navbar đen và mở rộng lề ra sát 2 bên giống ảnh đề */
 html body nav.navbar,
 html body nav.navbar-default,
 html body nav.navbar.staynest-navbar,
@@ -676,38 +683,66 @@ html body .staynest-navbar {
   background-image: none !important;
   border: none !important;
   border-radius: 0 !important;
-  margin-bottom: 0 !important;
-  padding: 6px 0 !important;
+  margin: 0 !important;
+  padding: 6px 24px !important;
+  width: 100% !important;
 }
 
 html body .staynest-navbar > .container,
 html body .staynest-navbar > .container-fluid {
   width: 100% !important;
-  max-width: 1170px !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-  padding-left: 15px !important;
-  padding-right: 15px !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
 }
 
-/* Ẩn nút toggle (cái gạch xám) trên màn hình desktop >= 768px và ẩn luôn nếu không cần */
-html body .staynest-navbar .navbar-toggle {
-  display: none !important;
+html body .staynest-navbar .navbar-header {
+  float: none !important;
+  margin: 0 !important;
 }
 
-/* Định dạng chữ thương hiệu StayNest bên trái */
 html body .staynest-navbar .navbar-brand {
   color: #ffffff !important;
   font-size: 16px;
   font-weight: bold;
   float: none !important;
   height: auto !important;
-  margin-left: 0 !important;
+  margin: 0 !important;
   padding: 10px 0 !important;
   text-decoration: none !important;
 }
 
-/* Định dạng các mục liên kết trên thanh điều hướng */
+@media (min-width: 768px) {
+  html body .staynest-navbar > .container,
+  html body .staynest-navbar > .container-fluid {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+  }
+
+  html body .staynest-navbar .navbar-collapse,
+  html body .staynest-navbar .navbar-collapse.collapse {
+    display: flex !important;
+    align-items: center !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  html body .staynest-navbar .navbar-nav,
+  html body .staynest-navbar .staynest-nav {
+    display: flex !important;
+    align-items: center !important;
+    float: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+  }
+}
+
 html body .staynest-navbar .navbar-nav > li > a,
 html body .staynest-navbar .staynest-nav > li > a {
   color: #e5e7eb !important;
@@ -731,64 +766,4 @@ html body .staynest-navbar .badge-booking {
   font-size: 11px;
   margin-left: 4px;
   padding: 2px 6px;
-}
-
-@media (min-width: 768px) {
-  html body .staynest-navbar > .container,
-  html body .staynest-navbar > .container-fluid {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-  }
-
-  html body .staynest-navbar .navbar-collapse,
-  html body .staynest-navbar .navbar-collapse.collapse {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: flex-end !important;
-    width: auto !important;
-    height: auto !important;
-    padding: 0 !important;
-    overflow: visible !important;
-  }
-
-  html body .staynest-navbar .navbar-nav,
-  html body .staynest-navbar .staynest-nav {
-    display: flex !important;
-    align-items: center !important;
-    float: none !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-  }
-}
-
-@media (max-width: 767px) {
-  html body .staynest-navbar > .container,
-  html body .staynest-navbar > .container-fluid {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: flex-start !important;
-  }
-
-  html body .staynest-navbar .navbar-collapse,
-  html body .staynest-navbar .navbar-collapse.collapse {
-    display: block !important;
-    height: auto !important;
-    width: 100%;
-    overflow: visible !important;
-  }
-
-  html body .staynest-navbar .navbar-nav,
-  html body .staynest-navbar .staynest-nav {
-    display: flex !important;
-    flex-wrap: wrap;
-    list-style: none !important;
-    margin: 6px 0 0 0 !important;
-    padding: 0 !important;
-  }
-
-  .staynest-nav > li > a {
-    padding: 6px 10px 6px 0 !important;
-  }
 }
