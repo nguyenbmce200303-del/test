@@ -11,17 +11,13 @@ body {
   color: #2c3e50;
 }
 
-/* Use a 12-column grid system to format web page content [1 point].
-Sử dụng hệ lưới 12 cột để định dạng nội dung trang web [1 điểm]. */
-
-/* Khung lưới 12 cột: chia 12 cột đều nhau (1fr) và tạo khoảng cách 20px giữa các ô */
+/* Use a 12-column grid system to format web page content [1 point]. */
 .grid-12 {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   gap: 20px;
 }
 
-/* Quy định số cột mà từng class chiếm trên lưới 12 cột (từ 1 đến 12 cột) */
 .col-1, .col-2, .col-3, .col-4, .col-5, .col-6,
 .col-7, .col-8, .col-9, .col-10, .col-11, .col-12 {
   float: none;
@@ -41,10 +37,7 @@ Sử dụng hệ lưới 12 cột để định dạng nội dung trang web [1 �
 .col-11 { grid-column: span 11; }
 .col-12 { grid-column: span 12; }
 
-/* Use margin and padding to create the right spacing for the contents [1 point].
-Sử dụng margin và padding để tạo khoảng cách phù hợp cho các nội dung [1 điểm]. */
-
-/* Khoảng cách cho thanh điều hướng và các liên kết menu */
+/* Use margin and padding to create the right spacing for the contents [1 point]. */
 .staynest-navbar {
   margin: 0 !important;
   padding: 12px 0 !important;
@@ -55,7 +48,6 @@ Sử dụng margin và padding để tạo khoảng cách phù hợp cho các n�
   padding: 18px 14px !important;
 }
 
-/* Khoảng cách cho khu vực banner và chữ/nút bên trong */
 .banner {
   margin: 0;
   padding: 68px 16px;
@@ -76,7 +68,6 @@ Sử dụng margin và padding để tạo khoảng cách phù hợp cho các n�
   padding: 8px 18px;
 }
 
-/* Khoảng cách và căn giữa cho phần nội dung chính và tiêu đề mục */
 .main-content {
   max-width: 1140px;
   margin: 34px auto 16px auto;
@@ -88,7 +79,6 @@ Sử dụng margin và padding để tạo khoảng cách phù hợp cho các n�
   padding: 0;
 }
 
-/* Khoảng cách cho từng thẻ homestay và các dòng thông tin bên trong */
 .homestay-item {
   margin: 0 0 20px 0;
   padding: 16px;
@@ -123,7 +113,6 @@ Sử dụng margin và padding để tạo khoảng cách phù hợp cho các n�
   padding: 5px 12px;
 }
 
-/* Khoảng cách cho khung Booking Cart và Tour Registration */
 .booking-cart,
 .tour-registration {
   margin: 0 0 20px 0;
@@ -165,7 +154,6 @@ Sử dụng margin và padding để tạo khoảng cách phù hợp cho các n�
   padding: 8px 14px;
 }
 
-/* Khoảng cách cho khu vực Customer Reviews và từng thẻ đánh giá */
 .reviews-section {
   max-width: 1140px;
   margin: 12px auto 36px auto;
@@ -192,7 +180,6 @@ Sử dụng margin và padding để tạo khoảng cách phù hợp cho các n�
   padding: 0 4px;
 }
 
-/* Khoảng cách cho footer */
 .footer {
   margin: 0 !important;
   padding: 22px 16px !important;
@@ -203,10 +190,7 @@ Sử dụng margin và padding để tạo khoảng cách phù hợp cho các n�
   padding: 0;
 }
 
-/* Use css to format the menu as shown above [0.5 points].
-Sử dụng CSS để định dạng menu như hình mẫu trên [0.5 điểm]. */
-
-/* Thanh điều hướng màu đen và căn lề cân đối giống ảnh mẫu */
+/* Use css to format the menu as shown above [0.5 points]. */
 html body nav.navbar,
 html body nav.navbar-default,
 html body nav.navbar.staynest-navbar,
@@ -259,7 +243,6 @@ html body .staynest-navbar > .container-fluid {
   }
 }
 
-/* Định dạng chữ thương hiệu StayNest bên trái */
 html body .staynest-navbar .navbar-brand {
   color: #ffffff !important;
   background: transparent !important;
@@ -274,7 +257,6 @@ html body .staynest-navbar .navbar-brand {
   text-decoration: none !important;
 }
 
-/* Định dạng các mục liên kết trên thanh điều hướng */
 html body .staynest-navbar .navbar-nav > li > a,
 html body .staynest-navbar .staynest-nav > li > a {
   color: #e5e7eb !important;
@@ -283,7 +265,6 @@ html body .staynest-navbar .staynest-nav > li > a {
   text-decoration: none !important;
 }
 
-/* Hiệu ứng khi rê chuột hoặc chọn vào mục menu */
 html body .staynest-navbar .navbar-nav > li > a:hover,
 html body .staynest-navbar .navbar-nav > li > a:focus,
 html body .staynest-navbar .staynest-nav > li > a:hover,
@@ -292,7 +273,6 @@ html body .staynest-navbar .staynest-nav > li > a:focus {
   background-color: transparent !important;
 }
 
-/* Định dạng badge số lượng giỏ hàng (Booking Cart) thành hình tròn */
 html body .staynest-navbar .badge-booking,
 html body #cart-count {
   display: inline-flex !important;
@@ -312,15 +292,11 @@ html body #cart-count {
   padding: 0 !important;
 }
 
-/* Nút thu gọn menu trên màn hình nhỏ */
 html body .staynest-navbar .navbar-toggle {
   display: none !important;
 }
 
-/* Use css to format the background color and text for the banner [1 point].
-Sử dụng CSS để định dạng màu nền và chữ cho banner [1 điểm]. */
-
-/* Màu nền xanh dương và căn giữa chữ cho banner */
+/* Use css to format the background color and text for the banner [1 point]. */
 .banner {
   background-color: #217dbb;
   color: #ffffff;
@@ -331,26 +307,22 @@ Sử dụng CSS để định dạng màu nền và chữ cho banner [1 điểm]
   text-decoration: none;
 }
 
-/* Định dạng tiêu đề lớn trong banner */
 .banner-content h1 {
   color: #ffffff;
   font-size: 36px;
   font-weight: bold;
 }
 
-/* Định dạng đoạn mô tả ngắn bên dưới tiêu đề banner */
 .banner-content p {
   color: #e8f4fc;
   font-size: 15px;
 }
 
-/* Định dạng nút CTA Explore Stays trong banner */
 .banner-btn {
   font-size: 14px;
   border-radius: 4px;
 }
 
-/* Dùng chung cho các nút xanh lá: Explore Stays, Book Now, Register Tour */
 html body .btn.banner-btn,
 html body .btn.homestay-btn,
 html body .btn.tour-btn {
@@ -370,10 +342,7 @@ html body .btn.tour-btn:hover {
   color: #ffffff !important;
 }
 
-/* Use css to format for 2 titles: "Popular Homestays" and "Customer Reviews" [0.5 points].
-Sử dụng CSS để định dạng 2 tiêu đề "Popular Homestays" và "Customer Reviews" [0.5 điểm]. */
-
-/* Định dạng chung và căn giữa cho 2 tiêu đề mục */
+/* Use css to format for 2 titles: "Popular Homestays" and "Customer Reviews" [0.5 points]. */
 html body .section-title {
   color: #222222 !important;
   font-size: 24px;
@@ -381,10 +350,7 @@ html body .section-title {
   text-align: center;
 }
 
-/* Use css to format the homestays section (images, text, and cards) [1 point].
-Sử dụng CSS để định dạng khu vực homestays (hình ảnh, chữ và thẻ) [1 điểm]. */
-
-/* Khung từng homestay: ảnh bên trái, thông tin bên phải */
+/* Use css to format the homestays section (images, text, and cards) [1.5 points]. */
 .homestay-item {
   display: grid;
   grid-template-columns: 200px 1fr;
@@ -396,7 +362,6 @@ Sử dụng CSS để định dạng khu vực homestays (hình ảnh, chữ và
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
-/* Khung chứa ảnh homestay */
 .homestay-img {
   width: 100%;
   height: 165px;
@@ -411,53 +376,42 @@ Sử dụng CSS để định dạng khu vực homestays (hình ảnh, chữ và
   object-fit: cover;
 }
 
-/* Tên homestay */
 .homestay-title {
   color: #222222;
   font-size: 18px;
   font-weight: bold;
 }
 
-/* Địa điểm và biểu tượng định vị */
 .homestay-location {
-  display: flex;
-  align-items: center;
-  gap: 4px;
   color: #6b7280;
   font-size: 12px;
 }
 
-.location-icon,
-.homestay-location .glyphicon {
-  flex-shrink: 0;
+.homestay-location .glyphicon,
+.homestay-location i,
+.homestay-location svg {
   color: #6b7280;
   margin-right: 3px;
 }
 
-/* Mô tả ngắn */
 .homestay-desc {
   color: #6b7280;
   font-size: 13px;
   line-height: 1.45;
 }
 
-/* Giá theo đêm */
 .homestay-price {
   color: #28a745;
   font-size: 16px;
   font-weight: bold;
 }
 
-/* Nút đặt phòng Book Now */
 .homestay-btn {
   font-size: 12px;
   border-radius: 3px;
 }
 
-/* Use css to format the booking cart and tour registration form [1 point].
-Sử dụng CSS để định dạng giỏ đặt phòng và biểu mẫu đăng ký tour [1 điểm]. */
-
-/* Khung thẻ Booking Cart và Tour Registration */
+/* Use css to format the booking cart [0.5 points] and tour registration form [0.5 points]. */
 .booking-cart,
 .tour-registration {
   background-color: #ffffff;
@@ -466,7 +420,6 @@ Sử dụng CSS để định dạng giỏ đặt phòng và biểu mẫu đăng
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
-/* Tiêu đề của Booking Cart và Tour Registration */
 .booking-cart h3,
 .tour-registration h3 {
   color: #222222;
@@ -479,13 +432,11 @@ Sử dụng CSS để định dạng giỏ đặt phòng và biểu mẫu đăng
   margin-right: 6px;
 }
 
-/* Vùng hiển thị khi chưa có booking nào */
 .cart-empty p {
   color: #6b7280;
   font-size: 13px;
 }
 
-/* Dòng tổng tiền giỏ hàng */
 .cart-total {
   color: #222222;
   font-size: 14px;
@@ -497,7 +448,6 @@ Sử dụng CSS để định dạng giỏ đặt phòng và biểu mẫu đăng
   font-size: 14px;
 }
 
-/* Nút thao tác trong Booking Cart xếp dọc full chiều ngang */
 html body .booking-cart .cart-btn,
 html body #checkout-btn.btn,
 html body #clear-cart-btn.btn {
@@ -524,13 +474,11 @@ html body #clear-cart-btn.btn {
   color: #ffffff !important;
 }
 
-/* Đoạn mô tả ngắn và form Tour Registration */
 .tour-desc {
   color: #6b7280;
   font-size: 12px;
 }
 
-/* Đưa nhãn (label) của Tour Registration nằm phía trên ô nhập liệu */
 .tour-registration .form-group {
   display: flex;
   flex-direction: column;
@@ -563,16 +511,12 @@ html body #clear-cart-btn.btn {
   box-shadow: none;
 }
 
-/* Nút gửi form Register Tour */
 .tour-btn {
   font-size: 13px;
   border-radius: 4px;
 }
 
-/* Use css to format the customer reviews section [1 point].
-Sử dụng CSS để định dạng khu vực đánh giá của khách hàng [1 điểm]. */
-
-/* Thẻ đánh giá của từng khách hàng */
+/* Use css to format the customer reviews section [1.5 points]. */
 .review-card {
   background-color: #ffffff;
   border: 1px solid #e5e7eb;
@@ -582,7 +526,6 @@ Sử dụng CSS để định dạng khu vực đánh giá của khách hàng [1
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
-/* Ảnh đại diện khách hàng bo tròn */
 .review-img {
   display: block;
   width: 72px;
@@ -591,14 +534,12 @@ Sử dụng CSS để định dạng khu vực đánh giá của khách hàng [1
   border-radius: 50%;
 }
 
-/* Tên khách hàng */
 html body .review-name {
   color: #222222 !important;
   font-size: 14px;
   font-weight: bold;
 }
 
-/* Nội dung nhận xét */
 .review-text {
   color: #6b7280;
   font-size: 12px;
@@ -606,10 +547,7 @@ html body .review-name {
   line-height: 1.5;
 }
 
-/* Use css to format the footer and responsive layout for mobile [1 point].
-Sử dụng CSS để định dạng footer và bố cục responsive cho màn hình điện thoại [1 điểm]. */
-
-/* Định dạng khu vực chân trang (Footer) */
+/* Use css to format the footer content [0.5 points]. */
 html body .footer {
   background-color: #1c1d1f !important;
   color: #e5e7eb !important;
@@ -621,7 +559,7 @@ html body .footer {
   font-size: 12px;
 }
 
-/* Bố cục thanh menu trên màn hình máy tính (từ 768px trở lên) */
+/* Use css to format website content on mobile devices [1 point]. */
 @media (min-width: 768px) {
   html body .staynest-navbar > .container,
   html body .staynest-navbar > .container-fluid {
@@ -652,9 +590,7 @@ html body .footer {
   }
 }
 
-/* Tinh chỉnh bố cục và kích thước trên màn hình điện thoại (tối đa 767px) */
 @media (max-width: 767px) {
-  /* Đưa mọi cột về chiếm trọn 12 cột để xếp chồng theo chiều dọc, tránh vỡ/tràn ngang */
   .col-1, .col-2, .col-3, .col-4, .col-5, .col-6,
   .col-7, .col-8, .col-9, .col-10, .col-11, .col-12 {
     grid-column: span 12;
@@ -700,7 +636,6 @@ html body .footer {
     font-size: 20px;
   }
 
-  /* Chuyển thẻ homestay thành 1 cột dọc trên điện thoại */
   .homestay-item {
     grid-template-columns: 1fr;
     gap: 12px;
