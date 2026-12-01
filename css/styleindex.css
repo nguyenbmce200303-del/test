@@ -47,7 +47,7 @@ Sử dụng margin và padding để tạo khoảng cách phù hợp cho các n�
 /* Khoảng cách cho thanh điều hướng và các liên kết menu */
 .staynest-navbar {
   margin: 0 !important;
-  padding: 2px 36px !important;
+  padding: 4px 0 !important;
 }
 
 .staynest-nav > li > a {
@@ -206,7 +206,7 @@ Sử dụng margin và padding để tạo khoảng cách phù hợp cho các n�
 /* Use css to format the menu as shown above [0.5 points].
 Sử dụng CSS để định dạng menu như hình mẫu trên [0.5 điểm]. */
 
-/* Thanh điều hướng màu đen và căn lề rộng ra sát 2 bên giống mẫu đề */
+/* Thanh điều hướng màu đen và căn lề cân đối giống ảnh mẫu */
 html body nav.navbar,
 html body nav.navbar-default,
 html body nav.navbar.staynest-navbar,
@@ -222,19 +222,41 @@ html body .staynest-navbar {
 html body .staynest-navbar > .container,
 html body .staynest-navbar > .container-fluid {
   width: 100% !important;
-  max-width: 100% !important;
-  margin: 0 !important;
-  padding-left: 0 !important;
-  padding-right: 0 !important;
+  max-width: 1170px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 15px !important;
+  padding-right: 15px !important;
 }
 
-html body .staynest-navbar .navbar-header {
-  float: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border: none !important;
-  box-shadow: none !important;
-  background: transparent !important;
+@media (min-width: 768px) {
+  html body .staynest-navbar > .container,
+  html body .staynest-navbar > .container-fluid {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+  }
+
+  html body .staynest-navbar .navbar-collapse,
+  html body .staynest-navbar .navbar-collapse.collapse {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  html body .staynest-navbar .navbar-nav,
+  html body .staynest-navbar .staynest-nav {
+    display: flex !important;
+    align-items: center !important;
+    float: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+  }
 }
 
 /* Định dạng chữ thương hiệu StayNest bên trái */
@@ -250,12 +272,6 @@ html body .staynest-navbar .navbar-brand {
   margin: 0 !important;
   padding: 12px 0 !important;
   text-decoration: none !important;
-}
-
-html body .staynest-navbar .navbar-brand::before,
-html body .staynest-navbar .navbar-brand::after {
-  content: none !important;
-  display: none !important;
 }
 
 /* Định dạng các mục liên kết trên thanh điều hướng */
