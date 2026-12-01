@@ -215,14 +215,22 @@ html body .staynest-navbar {
   background-image: none !important;
   border: none !important;
   border-radius: 0 !important;
+  width: 100% !important;
 }
 
 html body .staynest-navbar > .container,
 html body .staynest-navbar > .container-fluid {
   width: 100% !important;
   max-width: 100% !important;
-  padding-left: 15px !important;
-  padding-right: 15px !important;
+  margin: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+html body .staynest-navbar .navbar-brand img,
+html body .staynest-navbar .navbar-header > img,
+html body .staynest-navbar .navbar-header > a:not(.navbar-brand) img {
+  display: none !important;
 }
 
 /* Định dạng chữ thương hiệu StayNest bên trái */
@@ -232,6 +240,7 @@ html body .staynest-navbar .navbar-brand {
   font-weight: bold;
   float: none !important;
   height: auto !important;
+  margin: 0 !important;
   padding: 10px 0 !important;
   text-decoration: none !important;
 }
@@ -664,4 +673,3 @@ html body .footer {
     padding: 18px 14px;
   }
 }
-
