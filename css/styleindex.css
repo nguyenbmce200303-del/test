@@ -374,8 +374,8 @@ html body .btn.tour-btn:hover {
 Sử dụng CSS để định dạng 2 tiêu đề "Popular Homestays" và "Customer Reviews" [0.5 điểm]. */
 
 /* Định dạng chung và căn giữa cho 2 tiêu đề mục */
-.section-title {
-  color: #1f6feb;
+html body .section-title {
+  color: #222222 !important;
   font-size: 24px;
   font-weight: bold;
   text-align: center;
@@ -413,18 +413,23 @@ Sử dụng CSS để định dạng khu vực homestays (hình ảnh, chữ và
 
 /* Tên homestay */
 .homestay-title {
-  color: #1f2937;
+  color: #222222;
   font-size: 18px;
   font-weight: bold;
 }
 
-/* Địa điểm */
+/* Địa điểm và biểu tượng định vị */
 .homestay-location {
+  display: flex;
+  align-items: center;
+  gap: 4px;
   color: #6b7280;
   font-size: 12px;
 }
 
+.location-icon,
 .homestay-location .glyphicon {
+  flex-shrink: 0;
   color: #6b7280;
   margin-right: 3px;
 }
@@ -464,7 +469,7 @@ Sử dụng CSS để định dạng giỏ đặt phòng và biểu mẫu đăng
 /* Tiêu đề của Booking Cart và Tour Registration */
 .booking-cart h3,
 .tour-registration h3 {
-  color: #1f2937;
+  color: #222222;
   font-size: 17px;
   font-weight: bold;
 }
@@ -482,18 +487,24 @@ Sử dụng CSS để định dạng giỏ đặt phòng và biểu mẫu đăng
 
 /* Dòng tổng tiền giỏ hàng */
 .cart-total {
-  color: #1f2937;
+  color: #222222;
   font-size: 14px;
   font-weight: bold;
 }
 
 .cart-total strong {
-  color: #1f2937;
+  color: #222222;
   font-size: 14px;
 }
 
-/* Nút thao tác trong Booking Cart */
-.cart-btn {
+/* Nút thao tác trong Booking Cart xếp dọc full chiều ngang */
+html body .booking-cart .cart-btn,
+html body #checkout-btn.btn,
+html body #clear-cart-btn.btn {
+  display: block !important;
+  width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
   font-size: 13px;
   font-weight: 600;
   border-radius: 4px;
@@ -581,8 +592,8 @@ Sử dụng CSS để định dạng khu vực đánh giá của khách hàng [1
 }
 
 /* Tên khách hàng */
-.review-name {
-  color: #1f6feb;
+html body .review-name {
+  color: #222222 !important;
   font-size: 14px;
   font-weight: bold;
 }
