@@ -559,6 +559,94 @@ Sử dụng CSS để định dạng footer và bố cục responsive cho màn h
     padding: 16px;
   }
 
+
+
+  /* Ép màu thanh điều hướng, link và badge đúng theo mẫu đề */
+nav.navbar.staynest-navbar {
+  background-color: #22252a !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+nav.navbar.staynest-navbar .navbar-brand {
+  color: #f8f9fa !important;
+  text-decoration: none !important;
+}
+
+nav.navbar.staynest-navbar .staynest-nav > li > a {
+  color: #d0d5dd !important;
+  text-decoration: none !important;
+}
+
+nav.navbar.staynest-navbar .staynest-nav > li > a:hover,
+nav.navbar.staynest-navbar .staynest-nav > li > a:focus {
+  color: #ffffff !important;
+  background-color: transparent !important;
+}
+
+nav.navbar.staynest-navbar .badge-booking {
+  background-color: #28a745 !important;
+  color: #ffffff !important;
+}
+
+/* Ép màu các nút bấm khớp với mẫu đề */
+.banner-btn.btn,
+.homestay-btn.btn,
+.tour-btn.btn {
+  background-color: #28a745 !important;
+  border-color: #28a745 !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+.banner-btn.btn:hover,
+.homestay-btn.btn:hover,
+.tour-btn.btn:hover {
+  background-color: #218838 !important;
+  border-color: #1e7e34 !important;
+  color: #ffffff !important;
+}
+
+#checkout-btn.btn {
+  background-color: #337ab7 !important;
+  border-color: #2e6da4 !important;
+  color: #ffffff !important;
+}
+
+#clear-cart-btn.btn {
+  background-color: #d9534f !important;
+  border-color: #d43f3a !important;
+  color: #ffffff !important;
+}
+
+/* Đưa nhãn (label) của Tour Registration nằm phía trên ô nhập liệu */
+.tour-registration .form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.tour-registration .form-group > label,
+.tour-registration .form-group > [class*="col-"] {
+  float: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  text-align: left !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.tour-registration .form-group > label {
+  margin-bottom: 6px;
+}
+
+/* Đồng bộ màu nền footer với navbar */
+.footer {
+  background-color: #22252a !important;
+}
+
   .review-card {
     padding: 18px 14px;
   }
