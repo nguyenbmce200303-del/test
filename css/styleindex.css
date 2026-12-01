@@ -222,7 +222,7 @@ html body .staynest-navbar {
 html body .staynest-navbar > .container,
 html body .staynest-navbar > .container-fluid {
   width: 100% !important;
-  max-width: 1170px !important;
+  max-width: 1200px !important;
   margin-left: auto !important;
   margin-right: auto !important;
   padding-left: 15px !important;
