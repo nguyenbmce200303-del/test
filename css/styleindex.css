@@ -8,350 +8,317 @@ body {
   padding: 0;
   font-family: Arial, Helvetica, sans-serif;
   background-color: #f2f4f7;
-  color: #2c3e50;
+  color: #222222;
 }
 
-/* Use a 12-column grid system to format web page content [1 point]. */
-.grid-12 {
+/* Use a 12-column grid system to format web page content [1 point].
+Sử dụng hệ lưới 12 cột để định dạng nội dung trang web [1 điểm]. */
+
+/* Khung lưới 12 cột cho phần nội dung chính: chia 12 cột đều nhau (1fr) và tạo khoảng cách 20px giữa các ô */
+nav.navbar + div + div > div:nth-child(2) {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+/* Cột trái chiếm 8/12 cột và cột phải chiếm 4/12 cột */
+nav.navbar + div + div > div:nth-child(2) > div:first-child {
+  grid-column: span 8;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+nav.navbar + div + div > div:nth-child(2) > div:nth-child(2) {
+  grid-column: span 4;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Lưới 12 cột cho phần Customer Reviews: 3 thẻ chia đều mỗi thẻ 4/12 cột */
+nav.navbar + div + div + div > div:nth-child(2) {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   gap: 20px;
 }
 
-.col-1, .col-2, .col-3, .col-4, .col-5, .col-6,
-.col-7, .col-8, .col-9, .col-10, .col-11, .col-12 {
-  float: none;
-  width: auto;
+nav.navbar + div + div + div > div:nth-child(2) > div {
+  grid-column: span 4;
 }
 
-.col-1  { grid-column: span 1; }
-.col-2  { grid-column: span 2; }
-.col-3  { grid-column: span 3; }
-.col-4  { grid-column: span 4; }
-.col-5  { grid-column: span 5; }
-.col-6  { grid-column: span 6; }
-.col-7  { grid-column: span 7; }
-.col-8  { grid-column: span 8; }
-.col-9  { grid-column: span 9; }
-.col-10 { grid-column: span 10; }
-.col-11 { grid-column: span 11; }
-.col-12 { grid-column: span 12; }
+/* Use margin and padding to create the right spacing for the contents [1 point].
+Sử dụng margin và padding để tạo khoảng cách phù hợp cho các nội dung [1 điểm]. */
 
-/* Use margin and padding to create the right spacing for the contents [1 point]. */
-.staynest-navbar {
+/* Khoảng cách cho thanh điều hướng và các liên kết menu */
+nav.navbar {
   margin: 0 !important;
   padding: 12px 0 !important;
 }
 
-.staynest-nav > li > a {
-  margin: 0 4px;
-  padding: 18px 14px !important;
+.navbar .navbar-brand {
+  margin: 0 !important;
+  padding: 15px 0 !important;
 }
 
-.banner {
+.navbar .navbar-nav > li > a {
+  margin: 0 4px;
+  padding: 15px 14px !important;
+}
+
+/* Khoảng cách cho khu vực banner và chữ/nút bên trong */
+nav.navbar + div {
   margin: 0;
   padding: 68px 16px;
 }
 
-.banner-content h1 {
+nav.navbar + div h1 {
   margin: 0 0 10px 0;
   padding: 0;
 }
 
-.banner-content p {
-  margin: 0 0 18px 0;
+nav.navbar + div p {
+  margin: 0 0 12px 0;
   padding: 0;
 }
 
-.banner-btn {
+nav.navbar + div .btn-success {
   margin-top: 4px;
   padding: 8px 18px;
 }
 
-.main-content {
+/* Khoảng cách và căn giữa cho phần nội dung chính và tiêu đề mục */
+nav.navbar + div + div {
   max-width: 1140px;
   margin: 34px auto 16px auto;
   padding: 0 15px 10px 15px;
 }
 
-.section-title {
+nav.navbar + div + div > div:first-child h2 {
   margin: 0 0 22px 0;
   padding: 0;
 }
 
-.homestay-item {
-  margin: 0 0 20px 0;
+/* Khoảng cách cho từng thẻ homestay và các dòng thông tin bên trong */
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div {
+  margin: 0;
   padding: 16px;
 }
 
-.homestay-info {
-  padding: 0;
-}
-
-.homestay-title {
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div > div:nth-child(2) > div:nth-child(1) {
   margin: 0 0 6px 0;
   padding: 0;
 }
 
-.homestay-location {
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div > div:nth-child(2) > div:nth-child(2) {
   margin: 0 0 10px 0;
   padding: 0;
 }
 
-.homestay-desc {
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div > div:nth-child(2) > div:nth-child(3) {
   margin: 0 0 12px 0;
   padding: 0;
 }
 
-.homestay-price {
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div > div:nth-child(2) > div:nth-child(4) {
   margin: 0 0 12px 0;
   padding: 0;
 }
 
-.homestay-btn {
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div > div:nth-child(2) .btn-success {
   margin: 0;
   padding: 5px 12px;
 }
 
-.booking-cart,
-.tour-registration {
-  margin: 0 0 20px 0;
+/* Khoảng cách cho khung Booking Cart và Tour Registration */
+nav.navbar + div + div > div:nth-child(2) > div:nth-child(2) > div:first-child,
+#tour-registration {
+  margin: 0;
   padding: 20px;
 }
 
-.booking-cart h3,
-.tour-registration h3 {
+nav.navbar + div + div > div:nth-child(2) > div:nth-child(2) > div:first-child h3,
+#tour-registration h3 {
   margin: 0 0 12px 0;
   padding: 0;
 }
 
-.cart-empty p {
+nav.navbar + div + div > div:nth-child(2) > div:nth-child(2) > div:first-child p {
   margin: 10px 0;
   padding: 0;
 }
 
-.cart-total {
-  margin: 12px 0 14px 0;
+nav.navbar + div + div > div:nth-child(2) > div:nth-child(2) > div:first-child h4 {
+  margin: 12px 0 8px 0;
   padding: 0;
 }
 
-.cart-btn {
+#checkout-btn,
+#clear-cart-btn {
   margin: 0 0 8px 0;
   padding: 7px 12px;
 }
 
-.tour-desc {
+#tour-registration > p {
   margin: 0 0 14px 0;
   padding: 0;
 }
 
-.tour-registration .form-group {
+#tour-registration .form-group {
   margin-bottom: 12px;
 }
 
-.tour-btn {
+#tour-registration label {
+  margin-bottom: 6px;
+}
+
+#tour-registration .btn-success {
   margin-top: 6px;
   padding: 8px 14px;
 }
 
-.reviews-section {
+/* Khoảng cách cho khu vực Customer Reviews và từng thẻ đánh giá */
+nav.navbar + div + div + div {
   max-width: 1140px;
   margin: 12px auto 36px auto;
   padding: 10px 15px 20px 15px;
 }
 
-.review-card {
-  margin: 0 0 16px 0;
+nav.navbar + div + div + div > div:first-child h2 {
+  margin: 0 0 22px 0;
+  padding: 0;
+}
+
+nav.navbar + div + div + div > div:nth-child(2) > div > div {
+  margin: 0;
   padding: 22px 16px;
 }
 
-.review-img {
+nav.navbar + div + div + div > div:nth-child(2) img {
   margin: 0 auto 12px auto;
   padding: 0;
 }
 
-.review-name {
+nav.navbar + div + div + div > div:nth-child(2) h4 {
   margin: 0 0 8px 0;
   padding: 0;
 }
 
-.review-text {
+nav.navbar + div + div + div > div:nth-child(2) p {
   margin: 0;
   padding: 0 4px;
 }
 
-.footer {
-  margin: 0 !important;
-  padding: 22px 16px !important;
+/* Khoảng cách cho footer */
+nav.navbar + div + div + div + div {
+  margin: 0;
+  padding: 22px 16px;
 }
 
-.footer p {
+nav.navbar + div + div + div + div p {
   margin: 0;
   padding: 0;
 }
 
-/* Use css to format the menu as shown above [0.5 points]. */
-html body nav.navbar,
-html body nav.navbar-default,
-html body nav.navbar.staynest-navbar,
-html body .staynest-navbar {
+/* Use css to format the menu as shown above [0.5 points].
+Sử dụng CSS để định dạng menu như hình mẫu trên [0.5 điểm]. */
+
+/* Thanh điều hướng màu đen và căn lề cân đối giống ảnh mẫu */
+nav.navbar {
   background-color: #111111 !important;
   background-image: none !important;
   border: none !important;
   border-radius: 0 !important;
-  box-shadow: none !important;
-  width: 100% !important;
+  min-height: 54px;
 }
 
-html body .staynest-navbar > .container,
-html body .staynest-navbar > .container-fluid {
-  width: 100% !important;
-  max-width: 1200px !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-  padding-left: 15px !important;
-  padding-right: 15px !important;
-}
-
-@media (min-width: 768px) {
-  html body .staynest-navbar > .container,
-  html body .staynest-navbar > .container-fluid {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-  }
-
-  html body .staynest-navbar .navbar-collapse,
-  html body .staynest-navbar .navbar-collapse.collapse {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: flex-end !important;
-    width: auto !important;
-    height: auto !important;
-    padding: 0 !important;
-    overflow: visible !important;
-  }
-
-  html body .staynest-navbar .navbar-nav,
-  html body .staynest-navbar .staynest-nav {
-    display: flex !important;
-    align-items: center !important;
-    float: none !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-  }
-}
-
-html body .staynest-navbar .navbar-brand {
+/* Định dạng chữ thương hiệu StayNest bên trái */
+.navbar .navbar-brand {
   color: #ffffff !important;
-  background: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
   font-size: 16px;
   font-weight: bold;
-  float: none !important;
-  height: auto !important;
-  margin: 0 !important;
-  padding: 18px 0 !important;
-  text-decoration: none !important;
 }
 
-html body .staynest-navbar .navbar-nav > li > a,
-html body .staynest-navbar .staynest-nav > li > a {
+/* Định dạng các mục liên kết trên thanh điều hướng */
+.navbar .navbar-nav > li > a {
   color: #e5e7eb !important;
-  background-color: transparent !important;
   font-size: 13px;
-  text-decoration: none !important;
 }
 
-html body .staynest-navbar .navbar-nav > li > a:hover,
-html body .staynest-navbar .navbar-nav > li > a:focus,
-html body .staynest-navbar .staynest-nav > li > a:hover,
-html body .staynest-navbar .staynest-nav > li > a:focus {
+/* Hiệu ứng khi rê chuột hoặc chọn vào mục menu */
+.navbar .navbar-nav > li > a:hover,
+.navbar .navbar-nav > li > a:focus {
   color: #ffffff !important;
   background-color: transparent !important;
 }
 
-html body .staynest-navbar .badge-booking,
-html body #cart-count {
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  background-color: #28a745 !important;
-  color: #ffffff !important;
-  width: 22px !important;
-  height: 22px !important;
-  min-width: 22px !important;
-  max-width: 22px !important;
-  line-height: 22px !important;
-  font-size: 11px !important;
-  font-weight: bold !important;
-  border-radius: 50% !important;
-  margin-left: 6px !important;
-  padding: 0 !important;
+/* Định dạng badge số lượng giỏ hàng (Booking Cart) thành hình tròn */
+#cart-count.badge-booking {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  margin-left: 6px;
+  border-radius: 50%;
+  background-color: #28a745;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: bold;
 }
 
-html body .staynest-navbar .navbar-toggle {
-  display: none !important;
-}
+/* Use css to format the background color and text for the banner [1 point].
+Sử dụng CSS để định dạng màu nền và chữ cho banner [1 điểm]. */
 
-/* Use css to format the background color and text for the banner [1 point]. */
-.banner {
+/* Màu nền xanh dương và căn giữa chữ cho banner */
+nav.navbar + div {
   background-color: #217dbb;
   color: #ffffff;
   text-align: center;
 }
 
-.banner a {
-  text-decoration: none;
-}
-
-.banner-content h1 {
+/* Định dạng tiêu đề lớn trong banner */
+nav.navbar + div h1 {
   color: #ffffff;
   font-size: 36px;
   font-weight: bold;
 }
 
-.banner-content p {
+/* Định dạng đoạn mô tả ngắn bên dưới tiêu đề banner */
+nav.navbar + div p {
   color: #e8f4fc;
   font-size: 15px;
 }
 
-.banner-btn {
+/* Định dạng nút CTA Explore Stays trong banner */
+nav.navbar + div .btn-success {
+  background-color: #28a745 !important;
+  border-color: #28a745 !important;
+  color: #ffffff !important;
   font-size: 14px;
+  font-weight: 600;
   border-radius: 4px;
 }
 
-html body .btn.banner-btn,
-html body .btn.homestay-btn,
-html body .btn.tour-btn {
-  background-color: #28a745 !important;
-  background-image: none !important;
-  border-color: #28a745 !important;
-  color: #ffffff !important;
-  font-weight: 600;
-  text-decoration: none !important;
-}
+/* Use css to format for 2 titles: "Popular Homestays" and "Customer Reviews" [0.5 points].
+Sử dụng CSS để định dạng 2 tiêu đề "Popular Homestays" và "Customer Reviews" [0.5 điểm]. */
 
-html body .btn.banner-btn:hover,
-html body .btn.homestay-btn:hover,
-html body .btn.tour-btn:hover {
-  background-color: #218838 !important;
-  border-color: #1e7e34 !important;
-  color: #ffffff !important;
-}
-
-/* Use css to format for 2 titles: "Popular Homestays" and "Customer Reviews" [0.5 points]. */
-html body .section-title {
+/* Định dạng chung và căn giữa cho 2 tiêu đề mục */
+nav.navbar + div + div > div:first-child h2,
+nav.navbar + div + div + div > div:first-child h2 {
   color: #222222 !important;
   font-size: 24px;
   font-weight: bold;
   text-align: center;
 }
 
-/* Use css to format the homestays section (images, text, and cards) [1.5 points]. */
-.homestay-item {
+/* Use css to format the homestays section (images, text, and cards) [1.5 points].
+Sử dụng CSS để định dạng khu vực homestays (hình ảnh, chữ và thẻ) [1.5 điểm]. */
+
+/* Khung từng homestay: ảnh bên trái, thông tin bên phải */
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div {
   display: grid;
   grid-template-columns: 200px 1fr;
   gap: 18px;
@@ -362,162 +329,168 @@ html body .section-title {
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
-.homestay-img {
+/* Khung chứa ảnh homestay */
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div > div:first-child {
   width: 100%;
   height: 165px;
   overflow: hidden;
   border-radius: 4px;
 }
 
-.homestay-img img {
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div > div:first-child img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.homestay-title {
+/* Tên homestay */
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div > div:nth-child(2) > div:nth-child(1) {
   color: #222222;
   font-size: 18px;
   font-weight: bold;
 }
 
-.homestay-location {
+/* Địa điểm và biểu tượng định vị */
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div > div:nth-child(2) > div:nth-child(2) {
   color: #6b7280;
   font-size: 12px;
 }
 
-.homestay-location .glyphicon,
-.homestay-location i,
-.homestay-location svg {
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div > div:nth-child(2) > div:nth-child(2) .glyphicon {
   color: #6b7280;
-  margin-right: 3px;
+  margin-right: 4px;
 }
 
-.homestay-desc {
+/* Mô tả ngắn */
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div > div:nth-child(2) > div:nth-child(3) {
   color: #6b7280;
   font-size: 13px;
   line-height: 1.45;
 }
 
-.homestay-price {
+/* Giá theo đêm */
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div > div:nth-child(2) > div:nth-child(4) {
   color: #28a745;
   font-size: 16px;
   font-weight: bold;
 }
 
-.homestay-btn {
+/* Nút đặt phòng Book Now */
+nav.navbar + div + div > div:nth-child(2) > div:first-child > div > div:nth-child(2) .btn-success {
+  background-color: #28a745 !important;
+  border-color: #28a745 !important;
+  color: #ffffff !important;
   font-size: 12px;
+  font-weight: 600;
   border-radius: 3px;
 }
 
-/* Use css to format the booking cart [0.5 points] and tour registration form [0.5 points]. */
-.booking-cart,
-.tour-registration {
+/* Use css to format the "Booking cart" content [0.5 points].
+Sử dụng CSS để định dạng nội dung giỏ đặt phòng [0.5 điểm]. */
+
+/* Khung thẻ Booking Cart */
+nav.navbar + div + div > div:nth-child(2) > div:nth-child(2) > div:first-child {
   background-color: #ffffff;
   border: 1px solid #e5e7eb;
   border-radius: 6px;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
-.booking-cart h3,
-.tour-registration h3 {
+/* Tiêu đề của Booking Cart */
+nav.navbar + div + div > div:nth-child(2) > div:nth-child(2) > div:first-child h3 {
   color: #222222;
   font-size: 17px;
   font-weight: bold;
 }
 
-.booking-cart h3 .glyphicon,
-.tour-registration h3 .glyphicon {
-  margin-right: 6px;
-}
-
-.cart-empty p {
+/* Vùng hiển thị khi chưa có booking nào */
+nav.navbar + div + div > div:nth-child(2) > div:nth-child(2) > div:first-child p {
   color: #6b7280;
   font-size: 13px;
 }
 
-.cart-total {
+/* Dòng tổng tiền giỏ hàng */
+nav.navbar + div + div > div:nth-child(2) > div:nth-child(2) > div:first-child h4 {
   color: #222222;
   font-size: 14px;
   font-weight: bold;
 }
 
-.cart-total strong {
-  color: #222222;
-  font-size: 14px;
-}
-
-html body .booking-cart .cart-btn,
-html body #checkout-btn.btn,
-html body #clear-cart-btn.btn {
-  display: block !important;
-  width: 100% !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
+/* Nút thao tác trong Booking Cart xếp dọc full chiều ngang */
+#checkout-btn,
+#clear-cart-btn {
+  display: block;
+  width: 100%;
   font-size: 13px;
   font-weight: 600;
   border-radius: 4px;
 }
 
-html body #checkout-btn.btn {
-  background-color: #337ab7 !important;
-  background-image: none !important;
-  border-color: #2e6da4 !important;
-  color: #ffffff !important;
+#checkout-btn {
+  background-color: #337ab7;
+  border-color: #2e6da4;
+  color: #ffffff;
 }
 
-html body #clear-cart-btn.btn {
-  background-color: #d9534f !important;
-  background-image: none !important;
-  border-color: #d43f3a !important;
-  color: #ffffff !important;
+#clear-cart-btn {
+  background-color: #d9534f;
+  border-color: #d43f3a;
+  color: #ffffff;
 }
 
-.tour-desc {
+/* Use css to format the "Tour Registration" content [0.5 points].
+Sử dụng CSS để định dạng nội dung đăng ký tour [0.5 điểm]. */
+
+/* Khung thẻ Tour Registration */
+#tour-registration {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Tiêu đề của Tour Registration */
+#tour-registration h3 {
+  color: #222222;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+/* Đoạn mô tả ngắn và form Tour Registration */
+#tour-registration > p {
   color: #6b7280;
   font-size: 12px;
 }
 
-.tour-registration .form-group {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-}
-
-.tour-registration .form-group > label,
-.tour-registration .form-group > [class*="col-"] {
-  float: none !important;
-  width: 100% !important;
-  max-width: 100% !important;
-  text-align: left !important;
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-}
-
-.tour-registration label {
+#tour-registration label {
   color: #374151;
   font-size: 12px;
   font-weight: bold;
-  margin-bottom: 6px;
 }
 
-.tour-registration .form-control {
+#tour-registration .form-control {
   border-color: #d1d5db;
   border-radius: 4px;
   font-size: 13px;
   box-shadow: none;
 }
 
-.tour-btn {
+/* Nút gửi form Register Tour */
+#tour-registration .btn-success {
+  background-color: #28a745 !important;
+  border-color: #28a745 !important;
+  color: #ffffff !important;
   font-size: 13px;
+  font-weight: 600;
   border-radius: 4px;
 }
 
-/* Use css to format the customer reviews section [1.5 points]. */
-.review-card {
+/* Use css to format the content of the "Customer Reviews" title [1.5 points].
+Sử dụng CSS để định dạng nội dung phần đánh giá của khách hàng [1.5 điểm]. */
+
+/* Thẻ đánh giá của từng khách hàng */
+nav.navbar + div + div + div > div:nth-child(2) > div > div {
   background-color: #ffffff;
   border: 1px solid #e5e7eb;
   border-radius: 6px;
@@ -526,7 +499,8 @@ html body #clear-cart-btn.btn {
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
-.review-img {
+/* Ảnh đại diện khách hàng bo tròn */
+nav.navbar + div + div + div > div:nth-child(2) img {
   display: block;
   width: 72px;
   height: 72px;
@@ -534,124 +508,75 @@ html body #clear-cart-btn.btn {
   border-radius: 50%;
 }
 
-html body .review-name {
-  color: #2b6cb0 !important;
+/* Tên khách hàng */
+nav.navbar + div + div + div > div:nth-child(2) h4 {
+  color: #2b6cb0;
   font-size: 14px;
   font-weight: bold;
 }
 
-.review-text {
+/* Nội dung nhận xét */
+nav.navbar + div + div + div > div:nth-child(2) p {
   color: #6b7280;
   font-size: 12px;
   font-style: italic;
   line-height: 1.5;
 }
 
-/* Use css to format the footer content [0.5 points]. */
-html body .footer {
-  background-color: #1c1d1f !important;
-  color: #e5e7eb !important;
-  text-align: center !important;
+/* Use css to format the footer content [0.5 points].
+Sử dụng CSS để định dạng nội dung chân trang [0.5 điểm]. */
+
+/* Định dạng khu vực chân trang (Footer) */
+nav.navbar + div + div + div + div {
+  background-color: #1c1d1f;
+  color: #e5e7eb;
+  text-align: center;
 }
 
-.footer p {
-  color: #e5e7eb !important;
+nav.navbar + div + div + div + div p {
+  color: #e5e7eb;
   font-size: 12px;
 }
 
-/* Use css to format website content on mobile devices [1 point]. */
-@media (min-width: 768px) {
-  html body .staynest-navbar > .container,
-  html body .staynest-navbar > .container-fluid {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-  }
+/* Use css to format website content on mobile devices [1 point].
+Sử dụng CSS để định dạng nội dung trang web trên thiết bị di động [1 điểm]. */
 
-  html body .staynest-navbar .navbar-collapse,
-  html body .staynest-navbar .navbar-collapse.collapse {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: flex-end !important;
-    width: auto !important;
-    height: auto !important;
-    padding: 0 !important;
-    overflow: visible !important;
-  }
-
-  html body .staynest-navbar .navbar-nav,
-  html body .staynest-navbar .staynest-nav {
-    display: flex !important;
-    align-items: center !important;
-    float: none !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-  }
-}
-
+/* Tinh chỉnh bố cục và kích thước trên màn hình điện thoại (tối đa 767px) */
 @media (max-width: 767px) {
-  .col-1, .col-2, .col-3, .col-4, .col-5, .col-6,
-  .col-7, .col-8, .col-9, .col-10, .col-11, .col-12 {
-    grid-column: span 12;
+  nav.navbar + div + div > div:nth-child(2) {
+    grid-template-columns: 1fr;
   }
 
-  html body .staynest-navbar > .container,
-  html body .staynest-navbar > .container-fluid {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: flex-start !important;
+  nav.navbar + div + div > div:nth-child(2) > div:first-child,
+  nav.navbar + div + div > div:nth-child(2) > div:nth-child(2) {
+    grid-column: span 1;
   }
 
-  html body .staynest-navbar .navbar-collapse,
-  html body .staynest-navbar .navbar-collapse.collapse {
-    display: block !important;
-    height: auto !important;
-    width: 100%;
-    overflow: visible !important;
-  }
-
-  html body .staynest-navbar .navbar-nav,
-  html body .staynest-navbar .staynest-nav {
-    display: flex !important;
-    flex-wrap: wrap;
-    list-style: none !important;
-    margin: 6px 0 0 0 !important;
-    padding: 0 !important;
-  }
-
-  .staynest-nav > li > a {
-    padding: 6px 10px 6px 0 !important;
-  }
-
-  .banner {
-    padding: 46px 14px;
-  }
-
-  .banner-content h1 {
-    font-size: 26px;
-  }
-
-  .section-title {
-    font-size: 20px;
-  }
-
-  .homestay-item {
+  /* Chuyển thẻ homestay thành 1 cột dọc trên điện thoại */
+  nav.navbar + div + div > div:nth-child(2) > div:first-child > div {
     grid-template-columns: 1fr;
     gap: 12px;
     padding: 14px;
   }
 
-  .homestay-img {
+  nav.navbar + div + div > div:nth-child(2) > div:first-child > div > div:first-child {
     height: 170px;
   }
 
-  .booking-cart,
-  .tour-registration {
-    padding: 16px;
+  /* Chuyển thẻ đánh giá khách hàng thành 1 cột dọc trên điện thoại */
+  nav.navbar + div + div + div > div:nth-child(2) {
+    grid-template-columns: 1fr;
   }
 
-  .review-card {
-    padding: 18px 14px;
+  nav.navbar + div + div + div > div:nth-child(2) > div {
+    grid-column: span 1;
+  }
+
+  nav.navbar + div {
+    padding: 46px 14px;
+  }
+
+  nav.navbar + div h1 {
+    font-size: 26px;
   }
 }
