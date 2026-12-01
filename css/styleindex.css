@@ -452,4 +452,260 @@ Sử dụng CSS để định dạng khu vực homestays (hình ảnh, chữ và
 /* Use css to format the booking cart and tour registration form [1 point].
 Sử dụng CSS để định dạng giỏ đặt phòng và biểu mẫu đăng ký tour [1 điểm]. */
 
-/* Khung thẻ Booking Cart và
+/* Khung thẻ Booking Cart và Tour Registration */
+.booking-cart,
+.tour-registration {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Tiêu đề của Booking Cart và Tour Registration */
+.booking-cart h3,
+.tour-registration h3 {
+  color: #1f2937;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.booking-cart h3 .glyphicon,
+.tour-registration h3 .glyphicon {
+  margin-right: 6px;
+}
+
+/* Vùng hiển thị khi chưa có booking nào */
+.cart-empty p {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+/* Dòng tổng tiền giỏ hàng */
+.cart-total {
+  color: #1f2937;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.cart-total strong {
+  color: #1f2937;
+  font-size: 14px;
+}
+
+/* Nút thao tác trong Booking Cart */
+.cart-btn {
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+html body #checkout-btn.btn {
+  background-color: #337ab7 !important;
+  background-image: none !important;
+  border-color: #2e6da4 !important;
+  color: #ffffff !important;
+}
+
+html body #clear-cart-btn.btn {
+  background-color: #d9534f !important;
+  background-image: none !important;
+  border-color: #d43f3a !important;
+  color: #ffffff !important;
+}
+
+/* Đoạn mô tả ngắn và form Tour Registration */
+.tour-desc {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+/* Đưa nhãn (label) của Tour Registration nằm phía trên ô nhập liệu */
+.tour-registration .form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.tour-registration .form-group > label,
+.tour-registration .form-group > [class*="col-"] {
+  float: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  text-align: left !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.tour-registration label {
+  color: #374151;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.tour-registration .form-control {
+  border-color: #d1d5db;
+  border-radius: 4px;
+  font-size: 13px;
+  box-shadow: none;
+}
+
+/* Nút gửi form Register Tour */
+.tour-btn {
+  font-size: 13px;
+  border-radius: 4px;
+}
+
+/* Use css to format the customer reviews section [1 point].
+Sử dụng CSS để định dạng khu vực đánh giá của khách hàng [1 điểm]. */
+
+/* Thẻ đánh giá của từng khách hàng */
+.review-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  text-align: center;
+  height: 100%;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Ảnh đại diện khách hàng bo tròn */
+.review-img {
+  display: block;
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Tên khách hàng */
+.review-name {
+  color: #1f6feb;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Nội dung nhận xét */
+.review-text {
+  color: #6b7280;
+  font-size: 12px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* Use css to format the footer and responsive layout for mobile [1 point].
+Sử dụng CSS để định dạng footer và bố cục responsive cho màn hình điện thoại [1 điểm]. */
+
+/* Định dạng khu vực chân trang (Footer) */
+html body .footer {
+  background-color: #22252a !important;
+  color: #f8f9fa !important;
+  text-align: center;
+}
+
+.footer p {
+  color: #f8f9fa;
+  font-size: 12px;
+}
+
+/* Bố cục thanh menu trên màn hình máy tính (từ 768px trở lên) */
+@media (min-width: 768px) {
+  html body .staynest-navbar > .container,
+  html body .staynest-navbar > .container-fluid {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+  }
+
+  html body .staynest-navbar .navbar-collapse,
+  html body .staynest-navbar .navbar-collapse.collapse {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  html body .staynest-navbar .navbar-nav,
+  html body .staynest-navbar .staynest-nav {
+    display: flex !important;
+    align-items: center !important;
+    float: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+  }
+}
+
+/* Tinh chỉnh bố cục và kích thước trên màn hình điện thoại (tối đa 767px) */
+@media (max-width: 767px) {
+  /* Đưa mọi cột về chiếm trọn 12 cột để xếp chồng theo chiều dọc, tránh vỡ/tràn ngang */
+  .col-1, .col-2, .col-3, .col-4, .col-5, .col-6,
+  .col-7, .col-8, .col-9, .col-10, .col-11, .col-12 {
+    grid-column: span 12;
+  }
+
+  html body .staynest-navbar > .container,
+  html body .staynest-navbar > .container-fluid {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  html body .staynest-navbar .navbar-collapse,
+  html body .staynest-navbar .navbar-collapse.collapse {
+    display: block !important;
+    height: auto !important;
+    width: 100%;
+    overflow: visible !important;
+  }
+
+  html body .staynest-navbar .navbar-nav,
+  html body .staynest-navbar .staynest-nav {
+    display: flex !important;
+    flex-wrap: wrap;
+    list-style: none !important;
+    margin: 6px 0 0 0 !important;
+    padding: 0 !important;
+  }
+
+  .staynest-nav > li > a {
+    padding: 6px 10px 6px 0 !important;
+  }
+
+  .banner {
+    padding: 46px 14px;
+  }
+
+  .banner-content h1 {
+    font-size: 26px;
+  }
+
+  .section-title {
+    font-size: 20px;
+  }
+
+  /* Chuyển thẻ homestay thành 1 cột dọc trên điện thoại */
+  .homestay-item {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .homestay-img {
+    height: 170px;
+  }
+
+  .booking-cart,
+  .tour-registration {
+    padding: 16px;
+  }
+
+  .review-card {
+    padding: 18px 14px;
+  }
+}
