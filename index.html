@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StayNest Homestay Booking</title>
+
+  <!-- Bootstrap 3.3.7 -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  
+  <!--Embed your CSS here-->
+  <!-- đã sửa (B.1): thêm link styleindex.css -->
+  <link rel="stylesheet" href="css/styleindex.css">
+
+</head>
+<body>
+
+  <!-- Navbar -->
+  <!-- đã sửa (B.2/B.3): thêm class staynest-navbar -->
+  <nav class="navbar staynest-navbar"> <!--Menu content-->
+    <div class="container">
+
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-menu">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+
+        <a class="navbar-brand" href="#">StayNest</a>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navbar-menu">
+        <!-- đã sửa (B.2/B.3): thêm class staynest-nav -->
+        <ul class="nav navbar-nav navbar-right staynest-nav">
+          <li><a href="#">Homestays</a></li>
+          <li><a href="#">Tour Registration</a></li>
+          <li>
+            <a href="#">
+              Booking Cart
+              <span class="badge badge-booking" id="cart-count">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav> <!--Finish Menu content-->
+  
+  <!------------------------------------------------------------------------------------------------------------------------>
+
+  <!-- đã sửa (B.2/B.4): thêm class banner -->
+  <div class="banner"> <!--div containing banner content-->
+  
+	<div>
+   		 <!-- đã sửa (B.2/B.4): thêm class banner-content -->
+   		 <div class="banner-content">
+			<h1>Find Your Perfect Homestay</h1>
+			<p>Book cozy and beautiful stays for your next vacation.</p>
+			<br>
+			<!-- đã sửa (B.2/B.4): thêm class banner-btn -->
+			<a href="#" class="btn btn-success btn-lg banner-btn">Explore Stays</a>
+		</div>
+	</div>
+   
+  </div> <!-- Finish div containing banner content-->
+
+<!------------------------------------------------------------------------------------------------------------------------>
+  
+  <!-- đã sửa (B.2): thêm class main-content -->
+  <div class="main-content"> <!--div containing the main content-->
+
+    <!-- đã sửa (B.1): đổi dialog thành div.grid-12 để không bị ẩn tiêu đề -->
+    <div class="grid-12"> <!--div containing title content-->
+    	<!-- đã sửa (B.1): thêm class col-12 -->
+    	<div class="col-12">
+    		<!-- đã sửa (B.2/B.5): thêm class section-title -->
+    		<h2 class="section-title">Popular Homestays</h2>
+    	</div>
+    </div> <!--Finish div containing title content-->
+
+    <!-- đã sửa (B.1): thêm class grid-12 -->
+    <div class="grid-12"> <!--div containing the new row content-->
+
+      <!-- đã sửa (B.1): thêm class col-8 -->
+      <div class="col-8"> <!--div containing the main content on the left-->
+
+        <!-- Homestay 1 -->
+        <!-- đã sửa (B.2/B.6): thêm class cho Homestay 1 -->
+        <div class="homestay-item">
+          <div class="homestay-img">
+            <img src="images/h3.jpg" alt="Mountain View">
+          </div>
+
+          <div class="homestay-info">
+            <div class="homestay-title">Mountain View Cabin</div>
+            <div class="homestay-location">
+              <span class="glyphicon glyphicon-map-marker"></span>
+              Da Lat, Vietnam
+            </div>
+
+            <div class="homestay-desc">
+              Cozy wooden cabin with mountain scenery, fresh air, and modern amenities.
+            </div>
+
+            <div class="homestay-price">$85 / night</div>
+
+            <button class="btn btn-success homestay-btn">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Homestay 2 -->
+        <!-- đã sửa (B.2/B.6): thêm class cho Homestay 2 -->
+        <div class="homestay-item">
+          <div class="homestay-img">
+            <img src="images/h2.jpg" alt="Beach House">
+          </div>
+
+          <div class="homestay-info">
+            <div class="homestay-title">Beachside Villa</div>
+            <div class="homestay-location">
+              <span class="glyphicon glyphicon-map-marker"></span>
+              Da Nang, Vietnam
+            </div>
+
+            <div class="homestay-desc">
+              Relax in a luxurious villa near the beach with ocean views and private pool.
+            </div>
+
+            <div class="homestay-price">$140 / night</div>
+
+            <button class="btn btn-success homestay-btn">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Homestay 3 -->
+        <!-- đã sửa (B.2/B.6): thêm class cho Homestay 3 -->
+        <div class="homestay-item">
+          <div class="homestay-img">
+            <img src="images/h4.jpg" alt="City Apartment">
+          </div>
+
+          <div class="homestay-info">
+            <div class="homestay-title">Modern City Apartment</div>
+            <div class="homestay-location">
+              <span class="glyphicon glyphicon-map-marker"></span>
+              Ho Chi Minh City, Vietnam
+            </div>
+
+            <div class="homestay-desc">
+              Stylish apartment located in the city center with fast WiFi and smart TV.
+            </div>
+
+            <div class="homestay-price">$95 / night</div>
+
+            <button class="btn btn-success homestay-btn">Book Now</button>
+          </div>
+        </div>
+
+      </div> <!--Finsh div containing the main content on the left-->
+
+      <!-- Right Column -->
+      <!-- đã sửa (B.1): thêm class col-4 -->
+      <div class="col-4"> <!--div containing the main content on the right-->
+
+        <!-- đã sửa (B.2): đổi id thành class booking-cart để khớp CSS -->
+        <div class="booking-cart">  <!-- div containing the Booking cart contents-->
+          <h3>
+            <span class="glyphicon glyphicon-shopping-cart"></span>
+            Booking Cart
+          </h3>
+
+          <hr>
+
+          <!-- đã sửa (B.2): đổi id thành class cart-empty để khớp CSS -->
+          <div class="cart-empty">
+            <p>No bookings selected.</p>
+          </div>
+
+          <hr>
+
+          <!-- đã sửa (B.2): thêm class cart-total -->
+          <h4 class="cart-total">
+            Total:
+            <strong>$<span>0</span></strong>
+          </h4>
+
+          <br>
+
+          <button class="btn btn-primary btn-block cart-btn" id="checkout-btn">
+            Confirm Booking
+          </button>
+
+          <button class="btn btn-danger btn-block cart-btn" id="clear-cart-btn">
+            Clear Booking
+          </button>
+
+        </div> <!-- Finish div containing the Booking cart contents-->
+
+        
+        <!-- đã sửa (B.2): giữ id tour-registration và thêm class tour-registration -->
+        <div id="tour-registration" class="tour-registration"> <!-- Tour Registration Form -->
+
+          <h3>
+            <span class="glyphicon glyphicon-send"></span>
+            Tour Registration
+          </h3>
+
+          <!-- đã sửa (B.2): thêm class tour-desc -->
+          <p class="tour-desc">
+            Register for exciting local tours during your stay.
+          </p>
+
+          <form id="tour-form">
+
+            <div class="form-group">
+              <label for="fullname">Full Name</label>
+              <input type="text" class="form-control" id="fullname" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="tour-select">Select Tour</label>
+              <select class="form-control" id="tour-select">
+                <option>Da Lat Mountain Adventure</option>
+                <option>Da Nang Beach Discovery</option>
+                <option>Ho Chi Minh City Food Tour</option>
+                <option>Mekong Delta Experience</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="participants">Participants</label>
+              <input type="number" class="form-control" id="participants" min="1" value="1">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Additional Notes</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Any special requests..."></textarea>
+            </div>
+
+            <!-- đã sửa (B.2): thêm class tour-btn -->
+            <button type="submit" class="btn btn-success btn-block tour-btn">
+              Register Tour
+            </button>
+
+          </form>
+
+        </div> <!-- Finish Tour Registration Form -->
+
+      </div> <!--Finish div containing the main content on the right-->
+
+    </div> <!--Finish div containing the new row content-->
+
+  </div> <!--Finish div containing the main content-->
+  
+ <!------------------------------------------------------------------------------------------------------------------------>
+  
+<!-- đã sửa (B.2): thêm class reviews-section -->
+<div class="reviews-section"> <!--div containing review content-->
+
+  <!-- đã sửa (B.1): thêm class grid-12 -->
+  <div class="grid-12"> <!--div containing the review title content-->
+  	<!-- đã sửa (B.1): thêm class col-12 -->
+  	<div class="col-12">
+  		<!-- đã sửa (B.2/B.5): dùng class section-title khớp CSS -->
+  		<h2 class="section-title">Customer Reviews</h2>
+  	</div>
+  </div> <!--Finish div containing the review title content-->
+
+  <!-- đã sửa (B.1): thêm class grid-12 -->
+  <div class="grid-12"> <!--div containing detailed review content-->
+
+    <!-- đã sửa (B.1/B.8): thêm class col-4, review-card, review-img, review-name, review-text -->
+    <div class="col-4">
+      <div class="review-card">
+        <img src="images/f1.jpg" alt="Homestay" class="review-img">
+        <h4 class="review-name">Hyun Bin</h4>
+        <p class="review-text">
+          "Amazing service and beautiful homestays. The booking process was very easy."
+        </p>
+      </div>
+    </div>
+
+    <!-- đã sửa (B.1/B.8): thêm class col-4, review-card, review-img, review-name, review-text -->
+    <div class="col-4">
+      <div class="review-card">
+        <img src="images/f2.jpg" alt="Homestay" class="review-img">
+        <h4 class="review-name">Park Min Young</h4>
+        <p class="review-text">
+          "The mountain cabin experience was unforgettable. Highly recommended!"
+        </p>
+      </div>
+    </div>
+
+    <!-- đã sửa (B.1/B.8): thêm class col-4, review-card, review-img, review-name, review-text -->
+    <div class="col-4">
+      <div class="review-card">
+        <img src="images/f3.jpg" alt="Homestay" class="review-img">
+        <h4 class="review-name">Son Ye Jin</h4>
+        <p class="review-text">
+          "Luxury rooms, friendly support, and excellent locations across Vietnam."
+        </p>
+      </div>
+    </div>
+
+  </div> <!--Finish div containing detailed review content-->
+
+</div> <!--Finish div containing review content-->
+  
+  <!------------------------------------------------------------------------------------------------------------------------>
+
+  <!-- Footer -->
+  <!-- đã sửa (B.2): thêm class footer -->
+  <div class="footer"> <!--div containing footer content-->
+  
+  	<div>
+  		<div>
+      		<p>© 2026 StayNest Homestay Booking. All rights reserved.</p>
+  		</div>
+  	</div>
+  	
+  </div> <!--Finish div containing footer content-->
+ 
+<!------------------------------------------------------------------------------------------------------------------------>
+  <!-- jQuery -->
+  <script src="js/Jquery.js"></script>
+
+  <!-- Bootstrap JS -->
+  <script src="js/bootstrap.min.js"></script>
+
+  
+</body>
+</html>
