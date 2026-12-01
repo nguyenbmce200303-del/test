@@ -194,8 +194,8 @@ Sử dụng margin và padding để tạo khoảng cách phù hợp cho các n�
 
 /* Khoảng cách cho footer */
 .footer {
-  margin: 0;
-  padding: 20px 16px;
+  margin: 0 !important;
+  padding: 22px 16px !important;
 }
 
 .footer p {
@@ -600,13 +600,13 @@ Sử dụng CSS để định dạng footer và bố cục responsive cho màn h
 
 /* Định dạng khu vực chân trang (Footer) */
 html body .footer {
-  background-color: #22252a !important;
-  color: #f8f9fa !important;
-  text-align: center;
+  background-color: #1c1d1f !important;
+  color: #e5e7eb !important;
+  text-align: center !important;
 }
 
 .footer p {
-  color: #f8f9fa;
+  color: #e5e7eb !important;
   font-size: 12px;
 }
 
