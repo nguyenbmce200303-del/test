@@ -46,8 +46,8 @@ Sử dụng margin và padding để tạo khoảng cách phù hợp cho các n�
 
 /* Khoảng cách cho thanh điều hướng và các liên kết menu */
 .staynest-navbar {
-  margin-bottom: 0 !important;
-  padding: 4px 24px !important;
+  margin: 0 !important;
+  padding: 6px 28px !important;
 }
 
 .staynest-nav > li > a {
@@ -227,15 +227,20 @@ html body .staynest-navbar > .container-fluid {
   padding-right: 0 !important;
 }
 
-html body .staynest-navbar .navbar-brand img,
-html body .staynest-navbar .navbar-header > img,
-html body .staynest-navbar .navbar-header > a:not(.navbar-brand) img {
-  display: none !important;
+html body .staynest-navbar .navbar-header {
+  float: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  background: transparent !important;
 }
 
 /* Định dạng chữ thương hiệu StayNest bên trái */
 html body .staynest-navbar .navbar-brand {
   color: #ffffff !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
   font-size: 16px;
   font-weight: bold;
   float: none !important;
@@ -243,6 +248,12 @@ html body .staynest-navbar .navbar-brand {
   margin: 0 !important;
   padding: 10px 0 !important;
   text-decoration: none !important;
+}
+
+html body .staynest-navbar .navbar-brand::before,
+html body .staynest-navbar .navbar-brand::after {
+  content: none !important;
+  display: none !important;
 }
 
 /* Định dạng các mục liên kết trên thanh điều hướng */
@@ -274,11 +285,7 @@ html body .staynest-navbar .badge-booking {
 
 /* Nút thu gọn menu trên màn hình nhỏ */
 html body .staynest-navbar .navbar-toggle {
-  border-color: #495057;
-}
-
-html body .staynest-navbar .navbar-toggle .icon-bar {
-  background-color: #ffffff;
+  display: none !important;
 }
 
 /* Use css to format the background color and text for the banner [1 point].
