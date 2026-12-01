@@ -653,6 +653,34 @@ html body #clear-cart-btn.btn {
   color: #ffffff !important;
 }
 
+
+
+/* Đổi thanh điều hướng trên cùng thành màu đen */
+html body nav.navbar,
+html body nav.navbar-default,
+html body nav.navbar.staynest-navbar,
+html body .staynest-navbar {
+  background-color: #111111 !important;
+  background-image: none !important;
+  border-color: #111111 !important;
+  border-radius: 0 !important;
+}
+
+html body .staynest-navbar .navbar-brand,
+html body .staynest-navbar .navbar-nav > li > a,
+html body .staynest-navbar .staynest-nav > li > a {
+  color: #ffffff !important;
+  background-color: transparent !important;
+  text-decoration: none !important;
+}
+
+html body .staynest-navbar .navbar-brand:hover,
+html body .staynest-navbar .navbar-nav > li > a:hover,
+html body .staynest-navbar .staynest-nav > li > a:hover {
+  color: #cccccc !important;
+  background-color: transparent !important;
+}
+
 html body .footer {
   background-color: #22252a !important;
   color: #f8f9fa !important;
