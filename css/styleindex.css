@@ -47,12 +47,12 @@ Sử dụng margin và padding để tạo khoảng cách phù hợp cho các n�
 /* Khoảng cách cho thanh điều hướng và các liên kết menu */
 .staynest-navbar {
   margin: 0 !important;
-  padding: 4px 0 !important;
+  padding: 12px 0 !important;
 }
 
 .staynest-nav > li > a {
   margin: 0 4px;
-  padding: 12px 14px !important;
+  padding: 18px 14px !important;
 }
 
 /* Khoảng cách cho khu vực banner và chữ/nút bên trong */
@@ -270,7 +270,7 @@ html body .staynest-navbar .navbar-brand {
   float: none !important;
   height: auto !important;
   margin: 0 !important;
-  padding: 12px 0 !important;
+  padding: 18px 0 !important;
   text-decoration: none !important;
 }
 
