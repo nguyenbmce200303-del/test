@@ -665,12 +665,3 @@ html body .footer {
   }
 }
 
-
-
-/* Ẩn ảnh/icon lỗi nếu có nằm ngay trước chữ StayNest */
-html body .staynest-navbar .navbar-brand img,
-html body .staynest-navbar .navbar-header > img,
-html body .staynest-navbar .navbar-header > a:not(.navbar-brand) img {
-  display: none !important;
-}
-
